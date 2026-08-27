@@ -1,0 +1,55 @@
+# Python virtual environment
+backend/venv/
+venv/
+ENV/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Node / Frontend build dependencies & output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log*
+
+# Runtime Generated Data Assets (Stories, Images, Audio, Exports)
+backend/data/audio/*
+!backend/data/audio/.gitkeep
+backend/data/exports/*
+!backend/data/exports/.gitkeep
+backend/data/images/*
+!backend/data/images/.gitkeep
+backend/data/stories/*
+!backend/data/stories/.gitkeep
+
+# IDE / Editor config
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Glassmorphism and modern surface tokens */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(30, 41, 59, 0.65);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card:hover {
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+/* --- THEME 1: EDUCATIONAL COMIC STYLE --- */
+.theme-comic {
+  background: #ffffff;
+  color: #0f172a;
+  border: 4px solid #000000;
+  box-shadow: 7px 7px 0px #000000;
+  border-radius: 8px;
+}
+
+.theme-comic:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 10px 10px 0px #000000;
+}
+
+.comic-halftone-bg {
+  background-image: radial-gradient(#000000 15%, transparent 16%);
+  background-size: 10px 10px;
+}
+
+.comic-badge-tag {
+  background: #ffea00;
+  color: #000000;
+  border: 2px solid #000000;
+  font-family: Impact, Arial Black, sans-serif;
+  letter-spacing: 0.5px;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.comic-caption-box {
+  background: #fffde7;
+  border: 3px solid #000000;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.comic-speech-bubble {
+  background: #ffffff;
+  border: 2.5px solid #000000;
+  box-shadow: 2px 2px 0px #000000;
+  border-radius: 12px;
+}
+
+/* --- THEME 2: STORYBOOK STYLE --- */
+.theme-storybook {
+  background: radial-gradient(circle at 50% 0%, #2d1d40 0%, #171124 100%);
+  color: #fdfbf7;
+  border: 2px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.15);
+  border-radius: 20px;
+}
+
+.theme-storybook:hover {
+  border-color: rgba(212, 175, 55, 0.8);
+  box-shadow: 0 15px 35px -5px rgba(212, 175, 55, 0.25);
+  transform: translateY(-3px);
+}
+
+.storybook-caption-box {
+  background: rgba(255, 248, 220, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 12px;
+  font-family: Georgia, serif;
+}
+
+/* --- THEME 3: CARTOON 2D ANIMATION STYLE --- */
+.theme-cartoon {
+  background: #1e1b4b;
+  color: #ffffff;
+  border: 4px solid #0f172a;
+  box-shadow: 0 8px 0px #0f172a, 0 15px 25px rgba(0, 0, 0, 0.3);
+  border-radius: 24px;
+}
+
+.theme-cartoon:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 0px #0f172a, 0 20px 30px rgba(0, 0, 0, 0.4);
+}
+
+.cartoon-caption-box {
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+  border: 3px solid #0f172a;
+  border-radius: 18px;
+}
+
+/* --- THEME 4: MINIMAL ILLUSTRATION STYLE --- */
+.theme-minimal {
+  background: #090d16;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+}
+
+.theme-minimal:hover {
+  border-color: rgba(0, 240, 255, 0.5);
+  transform: translateY(-2px);
+}
