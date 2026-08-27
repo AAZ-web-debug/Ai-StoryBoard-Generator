@@ -54,3 +54,4 @@ backend/data/stories/*
 .DS_Store
 Thumbs.db
 desktop.ini
+*.pdf
