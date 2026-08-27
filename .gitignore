@@ -48,6 +48,7 @@ backend/data/stories/*
 *.ntvs*
 *.njsproj
 *.sln
+*.pdf
 
 # OS metadata
 .DS_Store
